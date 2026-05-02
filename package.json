@@ -1,0 +1,52 @@
+{
+  "name": "repo2agent",
+  "version": "0.1.0",
+  "description": "ESLint for AI coding agents: generate instructions, check drift, and gate repo agent-readiness.",
+  "type": "module",
+  "homepage": "https://github.com/Sanmu-27/repo2agent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sanmu-27/repo2agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sanmu-27/repo2agent/issues"
+  },
+  "bin": {
+    "repo2agent": "bin/repo2agent.js"
+  },
+  "scripts": {
+    "test": "node ./test/run-tests.js",
+    "lint": "node ./bin/repo2agent.js scan --dir .",
+    "smoke": "node ./bin/repo2agent.js init --dir . --dry-run",
+    "demo": "node ./scripts/demo.js && python ./scripts/render_gif.py",
+    "prepack": "npm test && node ./bin/repo2agent.js check --dir . && node ./bin/repo2agent.js doctor --dir . --min-score 70"
+  },
+  "keywords": [
+    "agents",
+    "ai-agent",
+    "codex",
+    "claude-code",
+    "cursor",
+    "copilot",
+    "agents-md",
+    "agent-readiness",
+    "github-action",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "docs/demo.svg",
+    "docs/demo.txt",
+    "examples",
+    "scripts",
+    "action.yml",
+    "LAUNCH.md",
+    "README.md",
+    "LICENSE"
+  ]
+}

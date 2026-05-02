@@ -1,0 +1,11 @@
+[project]
+name = "fastapi-agent-ready-example"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

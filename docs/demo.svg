@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640" role="img" aria-labelledby="title desc">
+  <title id="title">repo2agent terminal demo</title>
+  <desc id="desc">A terminal-style preview showing repo2agent generating agent files and running doctor suggestions.</desc>
+  <rect width="1180" height="640" fill="#f4f1e8"/>
+  <rect x="54" y="48" width="1072" height="544" rx="8" fill="#111827"/>
+  <rect x="54" y="48" width="1072" height="42" rx="8" fill="#1f2937"/>
+  <circle cx="84" cy="69" r="7" fill="#ef4444"/>
+  <circle cx="108" cy="69" r="7" fill="#f59e0b"/>
+  <circle cx="132" cy="69" r="7" fill="#22c55e"/>
+  <text x="78" y="132" font-family="Consolas, Menlo, monospace" font-size="22" fill="#e5e7eb">$ npx repo2agent init</text>
+  <text x="78" y="178" font-family="Consolas, Menlo, monospace" font-size="20" fill="#86efac">created AGENTS.md</text>
+  <text x="78" y="212" font-family="Consolas, Menlo, monospace" font-size="20" fill="#86efac">created CLAUDE.md</text>
+  <text x="78" y="246" font-family="Consolas, Menlo, monospace" font-size="20" fill="#86efac">created .cursor/rules/repo.mdc</text>
+  <text x="78" y="280" font-family="Consolas, Menlo, monospace" font-size="20" fill="#86efac">created .github/copilot-instructions.md</text>
+  <text x="78" y="326" font-family="Consolas, Menlo, monospace" font-size="20" fill="#fde68a">agent readiness: 78/100</text>
+  <text x="78" y="386" font-family="Consolas, Menlo, monospace" font-size="22" fill="#e5e7eb">$ npx repo2agent doctor</text>
+  <text x="78" y="432" font-family="Consolas, Menlo, monospace" font-size="20" fill="#bfdbfe">Score: 78/100 (close)</text>
+  <text x="78" y="478" font-family="Consolas, Menlo, monospace" font-size="20" fill="#e5e7eb">- ok: AGENTS.md</text>
+  <text x="78" y="512" font-family="Consolas, Menlo, monospace" font-size="20" fill="#fca5a5">- [medium] Add a typecheck command</text>
+  <text x="78" y="546" font-family="Consolas, Menlo, monospace" font-size="20" fill="#e5e7eb">  Fix: add tsc --noEmit, then run repo2agent init --force</text>
+</svg>

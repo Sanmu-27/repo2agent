@@ -1,0 +1,57 @@
+$ repo2agent doctor --dir examples/nextjs
+repo2agent doctor
+
+Score: 85/100 (ready)
+
+Agent files
+- missing: AGENTS.md
+- missing: CLAUDE.md
+- missing: .cursor/rules/repo.mdc
+- missing: .github/copilot-instructions.md
+
+Suggestions
+- [high] Generate missing agent instruction files
+  Missing: AGENTS.md, CLAUDE.md, .cursor/rules/repo.mdc, .github/copilot-instructions.md.
+  Fix: repo2agent init
+
+Detected commands
+- test: npm run test
+- lint: npm run lint
+- typecheck: npm run typecheck
+- build: npm run build
+- dev: npm run dev
+
+$ repo2agent init --dir examples/nextjs
+created AGENTS.md
+created CLAUDE.md
+created .cursor\rules\repo.mdc
+created .github\copilot-instructions.md
+agent readiness: 85/100
+
+$ repo2agent doctor --dir examples/nextjs
+repo2agent doctor
+
+Score: 100/100 (ready)
+
+Agent files
+- ok: AGENTS.md
+- ok: CLAUDE.md
+- ok: .cursor/rules/repo.mdc
+- ok: .github/copilot-instructions.md
+
+Suggestions
+- ok: No actionable issues detected.
+
+Detected commands
+- test: npm run test
+- lint: npm run lint
+- typecheck: npm run typecheck
+- build: npm run build
+- dev: npm run dev
+
+$ repo2agent check --dir examples/nextjs
+ok AGENTS.md
+ok CLAUDE.md
+ok .cursor\rules\repo.mdc
+ok .github\copilot-instructions.md
+agent readiness: 100/100

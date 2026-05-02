@@ -1,0 +1,28 @@
+name: repo2agent
+description: Check whether a repository is ready for AI coding agents.
+author: repo2agent contributors
+
+inputs:
+  min-score:
+    description: Minimum accepted agent-readiness score.
+    required: false
+    default: "70"
+  directory:
+    description: Repository directory to scan.
+    required: false
+    default: "."
+  check:
+    description: Also verify generated agent instruction files are up to date.
+    required: false
+    default: "true"
+
+runs:
+  using: composite
+  steps:
+    - name: Check generated agent files
+      if: ${{ inputs.check == 'true' }}
+      shell: bash
+      run: node "$GITHUB_ACTION_PATH/bin/repo2agent.js" check --dir "${{ inputs.directory }}"
+    - name: Run repo2agent doctor
+      shell: bash
+      run: node "$GITHUB_ACTION_PATH/bin/repo2agent.js" doctor --dir "${{ inputs.directory }}" --min-score "${{ inputs.min-score }}"
